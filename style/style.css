@@ -1,0 +1,561 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.merriweather-normal {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+/*----------- banner section------------ */
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    margin:47px 132px;
+    width:1240px;
+    height:564px;
+    background-image:linear-gradient(180deg,rgba(7,2,17,100%),rgba(7,2,17,0%)), url("../images/Banner\ Image.png");
+    border-radius: 16px;
+    text-align: center;
+    background-size:cover;
+    background-position:center;
+    color:white;
+   
+
+}
+
+.merriweather-normal h3{
+    font-size: 30px;
+    font-weight:normal;
+    padding-top:166px;
+
+}
+
+.merriweather-normal h1{
+    font-size: 68px;
+    font-weight:bold;
+    width:594px;
+    text-align: center;
+    margin:16px auto;
+
+}
+
+/* ---------------Category---------- */
+
+.category-content {
+    width:754px;
+    margin:112px 375px;
+}
+
+.category-content img{
+    width:754px;
+    height:470px;
+}
+
+.category-content h1{
+    font-size: 83px;
+    color:#ff0000;
+    font-family: inter;
+    text-align: center;
+    margin-bottom:47px;
+    
+
+}
+
+.category-content p{
+    font-size: 24px;
+    color:#ff0000;
+    font-family: inter;
+    text-align: center;
+    margin-bottom: 16px;
+    
+
+}
+
+.category-content h3{
+    font-size: 46px;
+    color:#070211;
+    font-family: inter;
+    text-align: center;
+    margin-bottom:47px;
+    
+
+}
+
+/* --------PARTY------- */
+
+.party{
+
+    background-image:linear-gradient(90deg,rgba(7,2,17,100%),rgba(7,2,17,0%)),url('../images/Vectorrr.png');
+    margin:47px 132px;
+    width:1240px;
+    height:564px;
+    border-radius: 16px;
+    text-align: center;
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.party-content img{
+    width:307px;
+    height:437px;
+    padding:64px 130px 64px 0px;
+}
+.party-details h1{
+    width:603px;
+    font-size: 60px;
+    text-align: left;
+    padding:118px 88px 23px 118px;
+}
+
+.party-details p{
+    width:655px;
+    font-size: 16px;
+    text-align: left;
+    margin:0px 37px 45px 118px;
+    color:rgba(255,255,255,80%);
+    font-family: inter;
+    font-weight:normal;
+}
+
+.party-details a{
+    font-size: 19px;
+    text-decoration: none;
+    color:rgba(255,255,255,100%);
+    font-family: inter;
+    font-weight:bold;
+    margin-right:440px;
+}
+
+.party-content{
+    display: flex;
+ 
+}
+
+/* ---------Location------------ */
+
+.location{
+  
+    width:1241px;
+    height:453px;
+    background:linear-gradient(180deg,rgba(255,0,0,10%),rgba(255,0,0,0%));
+    margin:113px 132px;
+    border-radius: 16px;
+    text-align: center;
+    
+    
+}
+
+.location p {
+  
+    width:516px;
+    height:158px;
+    font-family:inter;
+    font-size: 30px;
+    font-weight:600px;
+    margin:60px auto;
+    padding-top:110px ;
+    line-height: 52px;
+
+
+}
+
+.location span{
+    color:red;
+}
+
+.location button{
+
+    height:52px;
+    width:156px;
+    background-color:red;
+    color:white;
+    border:none;
+    border-radius: 8px;
+    font-family: inter;
+    font-size:18px;
+    font-weight: bold;
+}
+
+/* ------best-offer------- */
+
+.best-offer{
+
+    height:435px;
+    width:1241px;
+    display:flex;
+    margin:114px 132px;
+
+    
+}
+
+.offer{
+
+    width:369px;
+    height:240px;
+    margin-right:66px;
+    margin-top:98px;
+
+}
+
+
+.offer-image{
+
+    width:343px;
+    height:343px;
+    margin-right:220px;
+    margin-top:46px;
+    
+}
+
+.offer-year{
+
+
+    width:343px;
+    height:343px;
+    margin-top:105px;
+    margin-right:0px;
+
+}
+
+.offer-year img{
+
+    width:132px;
+    height:132px;
+    margin-top:40px;
+   
+}
+.offer-description{
+
+    font-family: inter;
+    font-size: 18px;
+    font-weight:normal;
+    color:rgba(7,2,17,.6);
+    margin-bottom:16px;
+    width:370px;
+    height: 120px;
+}
+
+.offer-title{
+
+    font-family: inter;
+    font-size: 23px;
+    font-weight:500;
+    color:red;
+    margin-bottom:16px;
+}
+
+
+.offer h1{
+    font-size: 45px;
+    color:black;
+    margin-bottom:20px;
+    font-weight: bold;
+}
+
+.offer-year h1{
+
+    font-family:inter;
+    font-size:45px;
+    font-weight:bold;
+    color:red;
+
+}
+
+.offer-year p{
+    width:240px;
+    height:80px;
+    margin-top:14px;
+    margin-bottom:0px;
+    
+
+}
+
+/* -----Holiday-Sale----- */
+
+.holiday-sale{
+
+    height:925px;
+    width:1241px;
+    margin:114px 132px;
+    position:relative;
+
+    
+}
+
+.red-rec{
+    width:1241px;
+    height: 221px;
+    position:absolute;
+    bottom:0;
+}
+
+.box{
+
+    width: 600px;
+    height: 488px;
+    position:absolute;
+    bottom:0;
+    z-index: 1;
+    margin-bottom: 70px;
+    margin-left: 55px;
+
+}
+
+.fifty{
+
+    float:right;
+    width:207px;
+    height:207px;
+    margin-top:130px;  
+    margin-right:37px; 
+    
+}
+
+.holiday-sale h3{
+    font-family: inter;
+    font-size:22px;
+    font-weight: 500px;
+    color:#070211;
+    text-align: center;
+}
+
+ .holiday-sale h1{
+    font-size:68px;
+    font-weight:bold;
+    color:#070211;
+    text-align: center;
+}
+
+ .holiday-sale p{
+    font-family: inter;
+    font-size:18px;
+    font-weight:normal;
+    color:rgba(0,0,0,.6);
+    text-align: center;
+    width: 1000px;
+    height:90px;
+    margin-left:118px;
+    margin-top:26px;
+    margin-bottom:60px;
+
+
+}
+
+/* ---------best-gift----------- */
+
+.best-gift{
+
+    height:1093px;
+    width:1241px;
+    margin:114px 132px;
+    position:relative;
+   
+
+}
+
+.best-gift h3{
+    font-family:inter;
+    color:red;
+    font-size:22px;
+    font-weight:normal;
+    margin-bottom:15px;
+}
+
+.best-gift h1{
+    color:black;
+    font-size:45px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+
+.best-gift p{
+    color:rgba(7,2,17,.6);
+    font-size:18px;
+    font-weight:normal;
+    margin-bottom:45px;
+    width:820px;
+}
+
+.best-img{
+    display:flex;
+    flex-wrap:wrap;
+    gap:22px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.best-img img{
+    width:398px;
+    height:423px;
+
+}
+
+/* ---------subscribe---------- */
+
+.subscribe{
+
+    height:554px;
+    width:1241px;
+    margin:114px 132px;
+    position:relative;
+    background-color:rgba(255,0,0,.07);
+
+
+}
+
+.sub-content{
+    width:842px;
+    height:302px;
+    margin:71px 200px 43px 200px;
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.sub-content  img{
+    width:100px;
+    height:95px;
+    margin-top:71px;
+    margin-bottom:25px;
+
+
+}
+.sub-content  h1{
+   font-size: 45px;
+   font-weight: bold;
+   margin-bottom: 21px;
+
+
+}
+
+.sub-content  p{
+   font-size: 20px;
+   font-weight:normal;
+   margin-bottom: 50px;
+   color:rgba(7,2,17,.6);
+   text-align: center;
+}
+
+form{
+    display:flex;
+   justify-content: center;  
+   
+}
+
+#email{
+    padding:21px 28px;
+    border-radius:50px 0px 0px 50px;
+    border:none;
+    width:412px;
+    height:65px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: inter;
+    margin-top: 42px;
+}
+
+.btn{
+
+    padding:20px 28px;
+    border-radius:0px 50px 50px 0px;
+    border:none;
+    width:197px;
+    height:65px;
+    box-sizing: border-box;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: inter;
+    background-color:rgb(255,0,0);
+    color:white;
+    margin-top: 42px;
+    
+}
+
+/* -----------footer---------- */
+
+footer{
+    margin:0px;
+    height:572px;
+    background-color:black;
+    color:white;
+
+}
+
+.contact{
+        height:75px;
+        width:1241px;
+        margin:114px 132px 47px 132px;
+        display: flex;
+        gap: 525px;
+        padding-top:113px;
+       
+        font-family: inter;
+        font-size: 22px;
+        font-weight: 500px;
+        line-height: 37px;
+}
+
+.call , .website{
+    display: flex;
+    gap:15px;
+    align-items: center;
+
+}
+
+.number-mail img{
+    width: 22px;
+    height: 22px;
+}
+
+.social-media{
+    border-top:1px solid rgba(255,255,255,.15);
+    margin: 47px 132px;
+    height: 151px;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:22px;
+}
+
+.social-media img{
+    width:61px;
+    height: 61px;
+}
+
+.copy-unscribe{
+    width:1241px;
+    display: flex;
+    justify-content: space-between;
+    margin:47px 132px 106px 132px;
+
+    font-family: inter;
+    font-size:20px;
+
+}
+
+.copy-unscribe button{
+    
+    background:none;
+    color:white;
+    border:none;
+    font-family: inter;
+    font-size:20px;
+
+}
+
+button, .btn{
+    cursor:pointer;
+}
+
